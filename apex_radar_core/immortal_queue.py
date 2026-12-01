@@ -47,7 +47,7 @@ CHANNEL_NICHE_MAP = {
     "Chicken Proof": "Homesteading security, predator-proof coop engineering, poultry nutrition, automated livestock protection systems",
     "Cosme-Fi": "Forensic cosmetic chemistry, skincare lab testing, luxury beauty formulation markups, active ingredient concentrations, Korean skin tech",
     "Cycle-Fi": "Performance cycling engineering, carbon fiber frame safety, groupset monopolies, Chinese carbon wheel testing, aero tech vs marketing",
-    "Luxe-Fi": "Ultra-luxury status symbols, high jewelry manufacturing costs, bespoke tailoring, auction market psychology, luxury conglomerates",
+    "Steel-Fi": "Outdoor utility knives, hunting and camping blades, American heritage pocket-knife metallurgy, OEM factory sourcing vs offshored manufacturing, vintage tang-stamp collecting, and statutory carry compliance (strictly advertiser-safe tool and collector focus)",
     "Mouse-Fi": "Competitive gaming mice, optical sensor engineering, latency testing, microswitch debouncing, 8000Hz polling rate reality, Chinese ultralights",
     "Scenti-Fi": "Niche fragrance perfumery, aroma chemical breakdown, synthetic vs natural oud, designer clone houses, maceration and performance myths",
     "Torque-Fi": "Automotive performance engineering, internal combustion teardowns, turbocharger reliability, transmission design failures, aftermarket dyno truth",
@@ -92,6 +92,12 @@ CHANNEL_EXPANDED_BRANDS_MAP = {
         "Toyota", "Honda", "Ford", "GM", "BMW", "Mercedes-Benz", "Porsche",
         "Volkswagen", "Audi", "Subaru", "Mazda", "Nissan", "Ferrari", "Lamborghini",
         "Garrett", "BorgWarner", "Bosch", "Brembo", "Bilstein"
+    ],
+    "Steel-Fi": [
+        "Buck Knives", "Case Knives", "Benchmade", "Spyderco", "Gerber", "Kershaw",
+        "Cold Steel", "SOG", "CRKT", "Ontario Knife Company", "ESEE", "TOPS Knives",
+        "Ka-Bar", "Schrade", "Victorinox", "Leatherman", "Ozark Trail", "Morakniv",
+        "Civivi", "CJRB"
     ],
     "Scenti-Fi": [
         "Creed", "Tom Ford", "Maison Francis Kurkdjian", "Roja Parfums",
